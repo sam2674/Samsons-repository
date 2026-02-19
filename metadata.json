@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NexusAI - Smart Customer Support",
+  "description": "A high-end AI-powered customer support platform featuring real-time chat, voice-enabled live assistance, and intelligent knowledge grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
